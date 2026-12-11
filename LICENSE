@@ -1,0 +1,57 @@
+METAVIER PROPRIETARY LICENSE — chip-meta-ai
+(C) 2026 Tomi Vier / Metavier — Owner & CEO, Pencipta dan Pembuat Chip
+
+Seluruh hak cipta dan hak kekayaan intelektual atas perangkat lunak,
+desain chip, RTL, model fabrikasi Terafab, dan dokumentasi dalam
+repositori ini adalah milik Tomi Vier (Metavier), Owner/CEO dan
+pencipta/pembuat chip. Lisensi ini berlaku untuk chip-meta-ai versi
+1.2.0 ke atas.
+
+1. TIDAK ADA LISENSI TERSIRAT (ALL RIGHTS RESERVED)
+   Kecuali dinyatakan lain secara tertulis oleh Pemilik, tidak ada hak
+   yang diberikan. Dilarang memperbanyak, mendistribusikan ulang,
+   mensublisensikan, menjual, menyewakan, atau membuat karya turunan
+   untuk distribusi tanpa izin tertulis dari Pemilik. Pemberitahuan
+   hak cipta dan lisensi ini tidak boleh dihapus atau diubah.
+
+2. UJI COBA (TRIAL / EVALUASI) — PAKET TOKEN 1B–10B
+   Penggunaan untuk uji coba/evaluasi hanya diizinkan dengan alokasi
+   token uji coba sebesar 1B–10B token (1 miliar sampai 10 miliar
+   token) yang diterbitkan dan/atau ditetapkan oleh Metavier sesuai
+   paket uji coba yang berlaku. Penggunaan tanpa alokasi token uji
+   coba yang sah dari Metavier tidak diizinkan. Izin uji coba hanya
+   mencakup evaluasi dan penelitian internal; TIDAK mencakup
+   fabrikasi, produksi, atau pemakaian komersial apa pun.
+
+3. FABRIKASI DAN PENGGUNAAN KOMERSIAL — SURAT IZIN RESMI WAJIB
+   Setiap penggunaan untuk fabrikasi — termasuk namun tidak terbatas
+   pada tape-out, fabrikasi wafer, pengemasan komersial, perakitan
+   modul untuk dijual, dan pemakaian pada produk yang dipasarkan —
+   WAJIB didahului dengan memperoleh surat izin persetujuan resmi
+   tertulis dari Pemilik. Untuk maksud tersebut, hubungi:
+
+       Tomi Vier / Metavier (Owner & CEO)
+       E-mail lisensi & izin fabrikasi: tom05ivier@gmail.com
+
+   Fabrikasi atau penggunaan komersial tanpa surat izin persetujuan
+   resmi tersebut merupakan pelanggaran lisensi ini.
+
+4. KEWAJIBAN PENGGUNA
+   Pengguna wajib mematuhi hukum yang berlaku, mencantumkan atribusi
+   "chip-meta-ai © Tomi Vier / Metavier" pada setiap penggunaan yang
+   diizinkan, dan menghentikan penggunaan serta menghapus salinan
+   segera setelah lisensi berakhir atau dicabut karena pelanggaran.
+
+5. TANPA JAMINAN (AS IS)
+   Perangkat lunak dan desain ini disediakan "sebagaimana adanya",
+   tanpa jaminan apa pun, tersurat maupun tersirat, termasuk namun
+   tidak terbatas pada kelayakan untuk fabrikasi atau kesesuaian
+   untuk tujuan tertentu. Pemilik tidak bertanggung jawab atas
+   kerugian yang timbul dari penggunaan karya ini.
+
+6. PENGAKHIRAN
+   Pelanggaran terhadap lisensi ini mengakhiri seluruh hak yang
+   diberikan secara otomatis, tanpa pemberitahuan tambahan.
+
+© 2026 Tomi Vier / Metavier — Owner & CEO, Pencipta/Pembuat Chip.
+Seluruh hak dilindungi undang-undang.

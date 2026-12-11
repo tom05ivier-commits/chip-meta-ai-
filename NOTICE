@@ -1,0 +1,18 @@
+chip-meta-ai is proprietary software.
+
+Copyright (c) 2026 Tomi Vier / Metavier — Owner & CEO, creator of the chip.
+Principal license: Metavier Proprietary License (see LICENSE;
+SPDX: LicenseRef-Metavier-Proprietary). All rights reserved.
+
+Trial/evaluation use requires a Metavier trial token allocation of
+1B–10B tokens. Fabrication or commercial use requires an official
+written approval letter from the owner first (licensing/fabrication
+contact in LICENSE).
+
+This project currently has no third-party runtime dependencies
+(Python >=3.10 standard library only; see pyproject.toml). Test/synthesis
+tooling used by the fabrication gate (iverilog, yosys) is external and
+not redistributed here.
+
+If third-party code is ever vendored into this repository, its license
+text and copyright notice must be added to this file and preserved.

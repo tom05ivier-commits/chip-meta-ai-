@@ -1,0 +1,12 @@
+{
+  "firewall_default_deny": true,
+  "internet_to_fab_ot_allowed": false,
+  "secure_boot_enforced": true,
+  "firmware_signing": true,
+  "logging_enabled": true,
+  "patch_mgmt_enabled": true,
+  "eda_jump_host_required": true,
+  "vendor_bastion_required": true,
+  "ot_update_via_signed_server": true,
+  "sbom_available": true
+}

@@ -1,0 +1,43 @@
+{
+  "kendaraan_otonom": {
+    "workload": "av-persepsi-l4",
+    "konfigurasi_disarankan": {
+      "chiplet": "vision-dsp-v2",
+      "chiplet_count": 2,
+      "memory": "lpddr5-32gb",
+      "memory_count": 1,
+      "package": "interposer-2.5d",
+      "safety_mcu": true
+    },
+    "alternatif_bandwidth_tinggi": {
+      "chiplet": "ai-core-s4",
+      "chiplet_count": 2,
+      "memory": "hbm3-16gb",
+      "memory_count": 1,
+      "package": "interposer-2.5d",
+      "safety_mcu": true
+    },
+    "catatan": "Optimizer memilih 2x vision + LPDDR5-32GB di interposer cold-plate: lolos termal worst-case 105C + redundansi wajib. HBM dipakai bila lalu lintas naik (lihat sapuan sensitivity)."
+  },
+  "robot": {
+    "workload": "robot-humanoid",
+    "konfigurasi_disarankan": {
+      "chiplet": "vision-dsp-v2",
+      "chiplet_count": 2,
+      "memory": "lpddr5-32gb",
+      "memory_count": 2,
+      "package": "interposer-2.5d"
+    },
+    "catatan": "2 chiplet untuk redundansi sensor dan loop kontrol 50 Hz."
+  },
+  "satelit": {
+    "workload": "satelit-leo",
+    "konfigurasi_disarankan": {
+      "chiplet": "radhard-ai-r1",
+      "chiplet_count": 2,
+      "memory": "sram-lpddr-rad",
+      "package": "keramik-hermetis-space"
+    },
+    "catatan": "Chiplet toleran radiasi 100krad (margin 2x misi 50krad) + memori rad-tolerant + package hermetis space-rated wajib; redundansi 2 chiplet ditegakkan."
+  }
+}
